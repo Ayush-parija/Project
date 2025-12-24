@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix</title>
+
+  <style>
+    @import url("https://fonts.googleapis.com/css?family=IBM+Plex+Sans&display=swap");
+    @import url("https://fonts.googleapis.com/css?family=Martel+Sans&display=swap");
+    @import url("https://fonts.googleapis.com/css?family=Roboto&display=swap");
+
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      font-family: "Roboto", sans-serif;
+      background-color: rgba(8, 8, 8, 0.89);
+    }
+
+    .navbar {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      justify-content: space-between;
+      background-color: transparent;
+      padding: 10px 30px;
+    }
+
+    .navbar ul {
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar li {
+      list-style: none;
+      margin: 0 20px;
+    }
+
+    .logo img {
+      width: 180px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      background-color: #e50914;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 3px;
+      font-weight: bold;
+    }
+
+    .main {
+      width: 100%;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url(https://assets.nflxext.com/ffe/siteui/vlv3/a1dc92ca-091d-4ca9-a05b-8cd44bbfce6a/f9368347-e982-4856-a5a4-396796381f28/RS-en-20191230-popsignuptwoweeks-perspective_alpha_website_large.jpg);
+      background-position: center;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 700px;
+      color: white;
+      text-align: center;
+    }
+
+    .area h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+
+    .area h3 {
+      font-size: 27px;
+      margin-top: 10px;
+    }
+
+    .search {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .box {
+      padding: 15px;
+      font-size: 18px;
+      width: 45%;
+      max-width: 500px;
+      border: none;
+    }
+
+    .try {
+      background-color: #e50914;
+      color: white;
+      padding: 15px 30px;
+      font-size: 18px;
+      cursor: pointer;
+      border: none;
+    }
+
+    .container1 {
+      width: 100%;
+      background-color: black;
+      padding: 50px 0;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .container1 img {
+      width: 60%;
+      max-width: 350px;
+      height: auto;
+    }
+
+    .text {
+      color: white;
+      width: 40%;
+      min-width: 300px;
+      margin: 20px;
+    }
+
+    .text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .text p {
+      font-size: 1.3rem;
+    }
+
+    .question {
+      width: 100%;
+      background-color: black;
+      padding: 50px 0;
+      text-align: center;
+      color: white;
+    }
+
+    .question h1 {
+      font-size: 40px;
+      margin-bottom: 30px;
+    }
+
+    .quest {
+      background-color: #303030;
+      color: white;
+      padding: 15px 30px;
+      font-size: 22px;
+      margin: 10px auto;
+      width: 60%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .search1 {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .box1 {
+      padding: 15px;
+      font-size: 18px;
+      width: 40%;
+      max-width: 500px;
+      border: none;
+    }
+
+    .try1 {
+      background-color: #e50914;
+      color: white;
+      padding: 15px 30px;
+      font-size: 18px;
+      cursor: pointer;
+      border: none;
+    }
+
+    .footer {
+      background-color: black;
+      color: #999;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footercon {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .list1 {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    .list1 li {
+      margin: 8px 0;
+    }
+
+    .list1 a {
+      color: #999;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .end {
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    @media (max-width: 980px) {
+      .area h1 {
+        font-size: 40px;
+      }
+      .box, .box1 {
+        width: 70%;
+      }
+      .quest {
+        width: 80%;
+        font-size: 20px;
+      }
+      .container1 {
+        flex-direction: column;
+      }
+      .container1 img {
+        width: 70%;
+      }
+    }
+  </style>
+
+  <script src="https://kit.fontawesome.com/bc3a1796c2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+ 
+  <header class="navbar">
+    <ul>
+      <li class="logo">
+        <img src="https://www.searchpng.com/wp-content/uploads/2019/02/Netflix-Logo-PNG-image-200x200.png" alt="Netflix Logo">
+      </li>
+      <li class="buttons">
+        <a href="#">Sign In</a>
+      </li>
+    </ul>
+  </header>
+
+ 
+  <section class="main">
+    <div class="area">
+      <h1>Unlimited movies, TV shows, and more.</h1>
+      <h3>Watch anywhere. Cancel anytime.</h3>
+      <div class="search">
+        <input type="email" class="box" placeholder="Email">
+        <button class="try">Try 30 days free <i class="fas fa-chevron-right"></i></button>
+      </div>
+      <h4>Ready to watch? Enter your email to create or access your account.</h4>
+    </div>
+  </section>
+
+  
+  <section class="container1">
+    <div class="text">
+      <h1>Enjoy on your TV.</h1>
+      <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+    </div>
+    <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="">
+  </section>
+
+  <section class="container1">
+    <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile.png" alt="">
+    <div class="text">
+      <h1>Download your shows to watch on the go.</h1>
+      <p>Save your data and watch all your favorites offline.</p>
+    </div>
+  </section>
+
+  <section class="container1">
+    <div class="text">
+      <h1>Watch everywhere.</h1>
+      <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV without paying more.</p>
+    </div>
+    <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/device-pile.png" alt="">
+  </section>
+
+
+  <section class="question">
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="quest"><span>What is Netflix?</span><i class="las la-plus"></i></div>
+    <div class="quest"><span>How much does Netflix cost?</span><i class="las la-plus"></i></div>
+    <div class="quest"><span>Where can I watch?</span><i class="las la-plus"></i></div>
+    <div class="quest"><span>How do I cancel?</span><i class="las la-plus"></i></div>
+    <div class="quest"><span>What can I watch on Netflix?</span><i class="las la-plus"></i></div>
+
+    <div class="search1">
+      <input type="email" class="box1" placeholder="Email">
+      <button class="try1">Try 30 days free <i class="fas fa-chevron-right"></i></button>
+    </div>
+
+  </section>
+
+  
+  <footer class="footer">
+    <div class="footercon">
+      <ul class="list1">
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Ways to Watch</a></li>
+      </ul>
+
+      <ul class="list1">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Terms of Use</a></li>
+      </ul>
+    </div>
+
+    <div class="end">Netflix US</div>
+  </footer>
+
+</body>
+</html>
